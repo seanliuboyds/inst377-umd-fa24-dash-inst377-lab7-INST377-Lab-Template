@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 7</title>
+    <style>
+        #loading { display: none; }
+        #results-table { display: none; }
+    </style>
+</head>
+<body>
+    <h1>Book Search</h1>
+    <form id="search-form">
+        <input type="text" id="book-title" required>
+        <button type="submit">Submit</button>
+    </form>
+    
+    <div id="loading">Loading...</div>
+    
+    <table id="results-table">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Authors</th>
+            </tr>
+        </thead>
+        <tbody id="results-body"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
